@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+    <title>KAMCO – Ashutosh Singh | 3D Digital Visiting Card</title>
+    <meta
+      name="description"
+      content="Interactive 3D digital visiting card for Ashutosh Singh, Manager – Power Tools Showroom at The Krishna American Oil Co. (KAMCO), Jalandhar."
+    />
+    <meta name="theme-color" content="#f7f7f6" />
+    <link rel="icon" type="image/png" href="./assets/kamco-logo.png" />
+
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:ital,wght@0,300;0,400;0,500;0,600;0,700;1,500&family=Oswald:wght@600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="./styles/main.css" />
+
+    <script type="importmap">
+      {
+        "imports": {
+          "react": "./vendor/react.mjs",
+          "react-dom": "./vendor/react-dom.mjs",
+          "react-dom/client": "./vendor/react-dom-client.mjs",
+          "htm": "./vendor/htm.mjs",
+          "three": "./vendor/three.module.min.js",
+          "three/addons/geometries/RoundedBoxGeometry.js": "./vendor/RoundedBoxGeometry.js",
+          "three/addons/environments/RoomEnvironment.js": "./vendor/RoomEnvironment.js",
+          "three/addons/renderers/CSS3DRenderer.js": "./vendor/CSS3DRenderer.js"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="./src/main.js"></script>
+  </body>
+</html>

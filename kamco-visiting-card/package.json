@@ -1,0 +1,16 @@
+{
+  "name": "kamco-digital-visiting-card",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Interactive 3D digital visiting card for The Krishna American Oil Co. (KAMCO) - Ashutosh Singh",
+  "scripts": {
+    "dev": "npx serve . -l 3000"
+  },
+  "keywords": [
+    "kamco",
+    "threejs",
+    "react",
+    "digital-visiting-card",
+    "3d"
+  ]
+}
